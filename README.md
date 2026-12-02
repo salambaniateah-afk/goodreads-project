@@ -1,7 +1,6 @@
 # Are Longer Books Rated Higher on Goodreads?
 
-**CIS 605 Programming for Data Science · Project · Fall 2026**  
-**Student:** Salam Khalid
+**CIS 605 Programming for Data Science**  
 
 ## Research question
 Is the length of a book associated with its average rating on Goodreads?
