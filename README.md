@@ -1,6 +1,7 @@
 # Are Longer Books Rated Higher on Goodreads?
 
 **CIS 605 Programming for Data Science**  
+**Student:** Salam Khalid
 
 ## Research question
 Is the length of a book associated with its average rating on Goodreads?
