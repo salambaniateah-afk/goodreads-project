@@ -32,4 +32,4 @@ Is the length of a book associated with its average rating on Goodreads?
 Longer books tend to be rated slightly higher, but the effect is small and does not show that length causes higher ratings.
 
 ## How to run
-By opening `books_project.ipynb` in Jupyter. It needs Python with Pandas, NumPy and Matplotlib, and an internet connection to load `books.csv` from this repository.
+Open `books_project.ipynb` in Jupyter and choose **Run → Run All Cells**. It needs Python with Pandas, NumPy and Matplotlib, and an internet connection to load `books.csv` from this repository.
